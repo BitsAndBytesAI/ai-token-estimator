@@ -1106,16 +1106,20 @@ npm run benchmark:tokenizer
 | gpt-5.6-sol | 4 | $4.00 |
 | gpt-5.6-terra | 4 | $2.00 |
 | gpt-6-astra | 4 | $10.00 |
+| gpt-6-astra-healthcare | 4 | $10.00 |
 | gpt-6-astra-law | 4 | $10.00 |
 | gpt-6-cyber | 4 | $20.00 |
 | gpt-6-luna | 4 | $0.10 |
 | gpt-6-rosalind | 4 | $10.00 |
 | gpt-6-sol | 4 | $2.00 |
 | gpt-6.1-sol | 4 | $2.00 |
+| gpt-6.1-sol-healthcare | 4 | $2.00 |
 | gpt-6.1-terra | 4 | $1.00 |
 | gpt-6.2-astra | 4 | $8.00 |
+| gpt-6.2-astra-healthcare | 4 | $8.00 |
 | gpt-6.2-astra-law | 4 | $8.00 |
 | gpt-6.2-sol | 4 | $2.00 |
+| gpt-6.2-sol-healthcare | 4 | $2.00 |
 | gpt-6.astra-law | 4 | $10.00 |
 | gpt-audio | 4 | $2.50 |
 | gpt-audio-1.5 | 4 | $2.50 |
@@ -1146,7 +1150,7 @@ npm run benchmark:tokenizer
 | claude-haiku-3 | 3.5 | $0.25 |
 | claude-haiku-3.5 | 3.5 | $0.80 |
 | claude-haiku-4.5 | 3.5 | $1.00 |
-| claude-haiku-5.5 | 3.5 | $100.00 |
+| claude-haiku-5.5 | 3.5 | $0.10 |
 | claude-opus | 3.5 | $5.00 |
 | claude-opus-3 | 3.5 | $15.00 |
 | claude-opus-4 | 3.5 | $15.00 |
@@ -1188,7 +1192,7 @@ npm run benchmark:tokenizer
 | gemini-3.5-flash | 4 | $1.50 |
 | gemini-3.5-live-translate | 4 | $3.50 |
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-07*
 <!-- SUPPORTED_MODELS_END -->
 
 ## Pricing Updates
